@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.0.0
+MinimumVisualStudioVersion = 18.0.0.0
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ModuBus", "ModuBus\ModuBus.vcxproj", "{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ModuBus.UnitTests", "tests\ModuBus.UnitTests.vcxproj", "{86AD3FEA-9A81-4D77-AE8B-37A20E3D63E4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21} = {D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ModuBus.IntegrationTests", "tests\ModuBus.IntegrationTests.vcxproj", "{B22E2EF9-EC17-4F3D-AC63-B9A0C1D7F84B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21} = {D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}.Debug|x64.ActiveCfg = Debug|x64
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}.Debug|x64.Build.0 = Debug|x64
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}.Release|x64.ActiveCfg = Release|x64
+		{D6BC8A3A-7D9C-4A8C-B16C-0F1C4F0D9A21}.Release|x64.Build.0 = Release|x64
+		{86AD3FEA-9A81-4D77-AE8B-37A20E3D63E4}.Debug|x64.ActiveCfg = Debug|x64
+		{86AD3FEA-9A81-4D77-AE8B-37A20E3D63E4}.Debug|x64.Build.0 = Debug|x64
+		{86AD3FEA-9A81-4D77-AE8B-37A20E3D63E4}.Release|x64.ActiveCfg = Release|x64
+		{86AD3FEA-9A81-4D77-AE8B-37A20E3D63E4}.Release|x64.Build.0 = Release|x64
+		{B22E2EF9-EC17-4F3D-AC63-B9A0C1D7F84B}.Debug|x64.ActiveCfg = Debug|x64
+		{B22E2EF9-EC17-4F3D-AC63-B9A0C1D7F84B}.Debug|x64.Build.0 = Debug|x64
+		{B22E2EF9-EC17-4F3D-AC63-B9A0C1D7F84B}.Release|x64.ActiveCfg = Release|x64
+		{B22E2EF9-EC17-4F3D-AC63-B9A0C1D7F84B}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

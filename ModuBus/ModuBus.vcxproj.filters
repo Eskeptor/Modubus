@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="..\src\ModbusClient.cpp" />
+    <ClCompile Include="..\src\adapters\RtuAdapter.cpp">
+      <Filter>Adapters</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\adapters\TcpAdapter.cpp">
+      <Filter>Adapters</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\core\PduCodec.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\transport\WindowsSerialTransport.cpp">
+      <Filter>Transport</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\transport\WinsockTransport.cpp">
+      <Filter>Transport</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\**\*.hpp" />
+    <ClInclude Include="..\include\modubus\**\*.hpp" />
+    <ClInclude Include="..\include\modubus\**\*.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\**\*.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\RtuAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\adapters\TcpAdapter.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusClient.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusError.hpp" />
+    <ClInclude Include="..\include\modubus\ModbusTypes.hpp" />
+    <ClInclude Include="..\include\modubus\PduCodec.hpp" />
+    <ClInclude Include="..\include\modubus\Result.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ISerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\ITcpTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WindowsSerialTransport.hpp" />
+    <ClInclude Include="..\include\modubus\transport\WinsockTransport.hpp" />
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Adapters</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Adapters</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Transport</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Transport</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Adapters</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Transport</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\modubus\**\*.hpp">
+      <Filter>Transport</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Adapters">
+      <UniqueIdentifier>{099886a9-19af-46ab-8796-27b3b99834fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{3799f325-7948-4d86-bf38-7825cb3d1b9b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Transport">
+      <UniqueIdentifier>{5e9bc086-8d57-47c5-9438-f64d35393656}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
